@@ -35,12 +35,15 @@
   </div>
 </template>
 <script>
-import { InPlaceEditorComponent } from '@syncfusion/ej2-vue-inplace-editor';
+import { InPlaceEditorComponent, DatePicker } from '@syncfusion/ej2-vue-inplace-editor';
 
 export default {
   name: "App",
   components: {
     'ejs-inplaceeditor': InPlaceEditorComponent
+  },
+  provide: {
+    inplaceeditor: [DatePicker]
   },
   data() {
     let frameWorkList = ['Android', 'JavaScript', 'jQuery', 'TypeScript',

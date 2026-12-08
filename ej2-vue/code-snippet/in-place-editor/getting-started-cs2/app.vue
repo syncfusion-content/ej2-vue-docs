@@ -119,7 +119,7 @@
 
 <script>
 
-import { InPlaceEditorComponent, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider } from '@syncfusion/ej2-vue-inplace-editor';
+import { InPlaceEditorComponent, DatePicker, DateTimePicker, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider } from '@syncfusion/ej2-vue-inplace-editor';
 
 
 export default {
@@ -174,7 +174,7 @@ export default {
         }
     },
     provide: {
-        inplaceeditor: [TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider]
+        inplaceeditor: [DatePicker, DateTimePicker, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider]
     }
 }
 </script>

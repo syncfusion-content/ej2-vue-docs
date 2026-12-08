@@ -15,7 +15,8 @@
 
 <script setup>
 
-import { InPlaceEditorComponent as EjsInplaceeditor } from '@syncfusion/ej2-vue-inplace-editor';
+import { provide } from 'vue';
+import { InPlaceEditorComponent as EjsInplaceeditor, DatePicker } from '@syncfusion/ej2-vue-inplace-editor';
 
 const datePickerModel = {
     placeholder: 'Select date',
@@ -23,6 +24,8 @@ const datePickerModel = {
 };
 const datePickerValue = new Date('11/23/2018');
 
+
+provide("inplaceeditor", [DatePicker]);
 </script>
 
 <style>

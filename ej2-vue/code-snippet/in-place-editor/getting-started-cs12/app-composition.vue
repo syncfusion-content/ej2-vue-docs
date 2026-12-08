@@ -35,7 +35,8 @@
   </div>
 </template>
 <script setup>
-import { InPlaceEditorComponent as EjsInplaceeditor } from '@syncfusion/ej2-vue-inplace-editor';
+import { provide } from 'vue';
+import { InPlaceEditorComponent as EjsInplaceeditor, DatePicker } from '@syncfusion/ej2-vue-inplace-editor';
 
 
 let frameWorkList = ['Android', 'JavaScript', 'jQuery', 'TypeScript',
@@ -55,6 +56,8 @@ const dateModel = {
   placeholder: 'Select date'
 }
 
+
+provide("inplaceeditor", [DatePicker]);
 </script>
 <style>
 @import "../node_modules/@syncfusion/ej2-material3-theme/styles/inplace-editor/index.css";
