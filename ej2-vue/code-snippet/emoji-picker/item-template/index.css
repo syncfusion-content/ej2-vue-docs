@@ -1,0 +1,12 @@
+#container {
+  margin: 50px auto;
+}
+
+.e-custom-emoji {
+    display: inline-block;
+    transition: transform 0.15s ease-in-out;
+}
+
+.e-emoji-picker-item:hover .e-custom-emoji {
+    transform: scale(1.3);
+}
