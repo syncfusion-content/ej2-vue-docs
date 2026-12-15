@@ -1,14 +1,14 @@
 ---
 layout: post
-title: Getting Started with Vue 2 AI AssistView | Syncfusion®
-description: Learn how to set up a Vue 2 project with Vue CLI and the Syncfusion Vue AI AssistView component, with a basic Options API example.
+title: Getting Started with Vue AI AssistView | Syncfusion®
+description: Learn how to get started with the Syncfusion Vue AI AssistView control. Explore setup, features, examples, and customization options.
 platform: ej2-vue
 control: AI AssistView
 documentation: ug
 domainurl: ##DomainURL##
 ---
 
-# Getting Started with Vue 2 AI AssistView
+# Getting Started with Vue AI AssistView
 
 This article provides a step-by-step guide for setting up a Vue 2 project using [Vue-CLI](https://cli.vuejs.org/) and integrating the Syncfusion<sup style="font-size:70%">&reg;</sup> Vue AI AssistView component.
 
