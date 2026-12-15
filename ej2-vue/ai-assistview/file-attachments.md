@@ -15,7 +15,7 @@ The AI AssistView component supports file attachments, allowing users to include
 
 ## Enable attachment
 
-Enable file attachment support by setting the [enableAttachments](https://ej2.syncfusion.com/vue/documentation/api/ai-assistview#enableattachments) property to `true`. By default, it is disabled.
+Enable file attachment support by setting the [enableAttachments](https://ej2.syncfusion.com/vue/documentation/api/ai-assistview#enableattachments) property to `true`. By default, it is enabled.
 
 {% tabs %}
 {% highlight ts tabtitle="Composition API (~/src/App.vue)" %}
@@ -64,7 +64,7 @@ Use the [allowedFileTypes](https://ej2.syncfusion.com/vue/documentation/api/ai-a
 
 ### Setting file size
 
-Configure the [maxFileSize](https://ej2.syncfusion.com/vue/documentation/api/ai-assistview/attachmentSettings#maxfilesize) property to define the maximum file size allowed for uploads. Specify the size in bytes. The default value is `2000000` bytes (2 MB). Files exceeding this limit will not be uploaded.
+Configure the [maxFileSize](https://ej2.syncfusion.com/vue/documentation/api/ai-assistview/attachmentSettings#maxfilesize) property to define the maximum file size allowed for uploads. Specify the size in bytes. The default value is `20971520` bytes (20 MB). Files exceeding this limit will not be uploaded.
 
 {% tabs %}
 {% highlight ts tabtitle="Composition API (~/src/App.vue)" %}
@@ -79,7 +79,7 @@ Configure the [maxFileSize](https://ej2.syncfusion.com/vue/documentation/api/ai-
 
 ### Setting maximum count
 
-Restrict how many files can be attached at once using [maximumCount](../api/ai-assistview/attachmentSettings#maximumcount) property. The default value is `10`. If users select more than the allowed count, the maximum count reached error will be displayed.
+Restrict how many files can be attached at once using [maximumCount](../api/ai-assistview/attachmentSettings#maximumcount) property. The default value is `5`. If users select more than the allowed count, the maximum count reached error will be displayed.
 
 {% tabs %}
 {% highlight ts tabtitle="Composition API (~/src/App.vue)" %}

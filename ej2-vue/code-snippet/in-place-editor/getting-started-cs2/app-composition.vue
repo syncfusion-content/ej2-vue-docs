@@ -119,7 +119,7 @@
 
 <script setup>
 
-import { InPlaceEditorComponent as EjsInplaceeditor, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider } from '@syncfusion/ej2-vue-inplace-editor';
+import { InPlaceEditorComponent as EjsInplaceeditor, DatePicker, DateTimePicker, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider } from '@syncfusion/ej2-vue-inplace-editor';
 
 const frameWorkList = ['Android', 'JavaScript', 'jQuery', 'TypeScript', 'Angular', 'React', 'Vue', 'Ionic'];
 
@@ -165,7 +165,7 @@ const dateTimeValue = new Date('11/23/2018 12:30 PM');
 const dateRangeValue = [new Date('11/12/2018'), new Date('11/15/2018')];
 const multivalue = ['Android'];
 
-provide("inplaceeditor", [TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider]);
+provide("inplaceeditor", [DatePicker, DateTimePicker, TimePicker, DateRangePicker, Rte, MultiSelect, AutoComplete, ComboBox, ColorPicker, Slider]);
 
 </script>
 

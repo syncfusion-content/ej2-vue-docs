@@ -14,7 +14,7 @@ This section describes the rating events that will be triggered when appropriate
 
 ## beforeItemRender
 
-The rating component triggers the [`beforeItemRender`](https://ej2.syncfusion.com/vue/documentation/api/rating/index-default#beforeitemrender) event before rendering each rating item. The [`RatingItemEventArgs`](https://ej2.syncfusion.com/vue/documentation/api/rating/ratingItemEventArgs) passed as an event argument provides the details of the item to be rendered.
+The rating component triggers the [`beforeItemRender`](https://ej2.syncfusion.com/vue/documentation/api/rating#beforeitemrender) event before rendering each rating item. The [`RatingItemEventArgs`](https://ej2.syncfusion.com/vue/documentation/api/rating/ratingItemEventArgs) passed as an event argument provides the details of the item to be rendered.
 
 ```
 <template>

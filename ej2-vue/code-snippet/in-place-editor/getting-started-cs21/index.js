@@ -1,6 +1,6 @@
 
 import Vue from 'vue';
-import { InPlaceEditorPlugin } from '@syncfusion/ej2-vue-inplace-editor';
+import { InPlaceEditorPlugin, DatePicker } from '@syncfusion/ej2-vue-inplace-editor';
 
 Vue.use(InPlaceEditorPlugin);
 
@@ -22,6 +22,9 @@ new Vue({
 `,
 
   name: 'app',
+  provide: {
+    inplaceeditor: [DatePicker]
+  },
       data () {
         return {
             datePickerModel: {

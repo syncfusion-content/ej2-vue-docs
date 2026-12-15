@@ -31,7 +31,7 @@ In the following example, AI AssistView component rendered with footer toolbar i
 
 ### Toolbar positioning
 
-You can use the [toolbarPosition](../api/ai-assistview/footerToolbarSettingsModel#toolbarPosition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Inline`.
+You can use the [toolbarPosition](../api/ai-assistview/footerToolbarSettingsModel#toolbarPosition) property to customize footer toolbar position. It has two modes such as `Inline`, and `Bottom`. By default, the toolbarPosition is `Bottom`.
 
 By settings toolbarPosition as `Bottom`, footer items will be rendered at the bottom with a dedicated footer area.
 
@@ -208,112 +208,6 @@ In the following example, toolbar item type is set with `Right`.
   
 {% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/align" %}
 
-#### Enabling tab key navigation in toolbar
-
-You can use the [`tabIndex`](../api/ai-assistview/toolbarItemModel#tabindex) property of a Toolbar item to enable tab key navigation for the item. By default, the user can switch between items using the arrow keys, but the `tabIndex` property allows you to switch between items using the `Tab` and `Shift+Tab` keys as well.
-
-To use the `tabIndex` property, set it for each Toolbar item which you want to enable tab key navigation. The `tabIndex` property should be set to a positive integer value. A value of `0` or a negative value will disable tab key navigation for the item.
-
-For example, to enable tab key navigation for two Toolbar items you can use the following code:
-
-```html
-
-<template>
-  <div id='container' style="height: 350px; width: 650px;">
-    <br>
-    <ejs-aiassistview id='aiAssistView' :toolbar-settings="toolbarSettings" :prompt-request="onPromptRequest" ref="aiassist"></ejs-aiassistview>
-  </div>
-</template>
-<script>
-import { AIAssistViewComponent } from "@syncfusion/ej2-vue-interactive-chat";
-
-export default {
-  components: {
-    'ejs-aiassistview': AIAssistViewComponent
-  },
-  data: function () {
-    return {
-      toolbarSettings: {
-        items: [
-            { text: "Item 1", tabIndex: 1 },
-            { text: "Item 2", tabIndex: 2 }
-        ]
-      }
-    }
-  },
-  methods: {
-    onPromptRequest: (args) => {
-      setTimeout(() => {
-        let defaultAiassist = this.$refs.aiassist.ej2Instances;
-        let defaultResponse = 'For real-time prompt processing, connect the AI AssistView component to your preferred AI service, such as OpenAI or Azure Cognitive Services. Ensure you obtain the necessary API credentials to authenticate and enable seamless integration.';
-        defaultAiassist.addPromptResponse(defaultResponse);
-      }, 1000);
-    }
-  }
-}
-</script>
-<style>
-@import "../node_modules/@syncfusion/ej2-base/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-inputs/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-navigations/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-notifications/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-interactive-chat/styles/tailwind3.css";
-</style>
-
-```
-
-With the above code, the user can switch between the two Toolbar items using the Tab and Shift+Tab keys, in addition to using the arrow keys. The items will be navigated in the order specified by the `tabIndex` values.
-
-If you set the `tabIndex` value to 0 for all Toolbar items, tab key navigation will be based on the element order rather than the `tabIndex` values. For example:
-
-```html
-
-<template>
-  <div id='container' style="height: 350px; width: 650px;">
-    <br>
-    <ejs-aiassistview id='aiAssistView' :toolbar-settings="toolbarSettings" :prompt-request="onPromptRequest" ref="aiassist"></ejs-aiassistview>
-  </div>
-</template>
-<script>
-import { AIAssistViewComponent } from "@syncfusion/ej2-vue-interactive-chat";
-
-export default {
-  components: {
-    'ejs-aiassistview': AIAssistViewComponent
-  },
-  data: function () {
-    return {
-      toolbarSettings: {
-        items: [
-            { text: "Item 1", tabIndex: 0 },
-            { text: "Item 2", tabIndex: 0 }
-        ]
-      }
-    }
-  },
-  methods: {
-    onPromptRequest: (args) => {
-      setTimeout(() => {
-        let defaultAiassist = this.$refs.aiassist.ej2Instances;
-        let defaultResponse = 'For real-time prompt processing, connect the AI AssistView component to your preferred AI service, such as OpenAI or Azure Cognitive Services. Ensure you obtain the necessary API credentials to authenticate and enable seamless integration.';
-        defaultAiassist.addPromptResponse(defaultResponse);
-      }, 1000);
-    }
-  }
-}
-</script>
-<style>
-@import "../node_modules/@syncfusion/ej2-base/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-inputs/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-navigations/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-notifications/styles/tailwind3.css";
-@import "../node_modules/@syncfusion/ej2-interactive-chat/styles/tailwind3.css";
-</style>
-
-```
-
-In this case, the user can switch between the two Toolbar items using the Tab and Shift+Tab keys, and the items will be navigated in the order in which they appear in the DOM.
-
 #### Setting template
 
 You can use the [template](../api/ai-assistview/toolbarItemModel#template) property to add custom toolbar item in the AI AssistView.
@@ -398,6 +292,31 @@ In the following example, AI AssistView renders with built-in toolbar items.
 {% endtabs %}
   
 {% previewsample "page.domainurl/code-snippet/ai-assistview/assist-view/prompts" %}
+
+Response feedback lets users rate each response as helpful or unhelpful. A negative rating can include the reasons and a comment, so the feedback tells you what went wrong.
+
+The [enableFeedback](../api/ai-assistview#enablefeedback) property controls whether users can rate responses. The default value is `true`. Set it to `false` to hide the rating actions.
+
+The rating is stored on the response in the [prompts](../api/ai-assistview#prompts) collection:
+
+| Field | Description |
+|---|---|
+| `isResponseHelpful` | `true` when the response was rated helpful, `false` when it was rated unhelpful, and `null` when it was not rated. |
+| `feedbackReasons` | Reasons of an unhelpful rating: `notFactual`, `didntFollow`, `wrongTool`, `tooLong` or `formatting`. |
+| `feedbackComment` | Free text the user added to the rating. |
+
+Set these fields when you load a conversation to show an earlier rating. The [responseFeedback](../api/ai-assistview#responsefeedback) event fires when the user rates a response, and reports new ratings. Use it to send the rating to your own analytics or to your back end.
+
+{% tabs %}
+{% highlight html tabtitle="Composition API (~/src/App.vue)" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/app-composition.vue %}
+{% endhighlight %}
+{% highlight html tabtitle="Options API (~/src/App.vue)" %}
+{% include code-snippet/ai-assistview/toolbar-items/response-feedback/app.vue %}
+{% endhighlight %}
+{% endtabs %}
+
+{% previewsample "page.domainurl/code-snippet/ai-assistview/toolbar-items/response-feedback" %}
 
 #### Setting width
 

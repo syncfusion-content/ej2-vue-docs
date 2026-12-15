@@ -10,7 +10,7 @@ domainurl: ##DomainURL##
 
 # Syncfusion CLI in Vue Components
 
-The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line tool that helps developers create, configure, and manage Vue projects with Syncfusion<sup style="font-size:70%">&reg;</sup> Vue components. It simplifies project setup by enabling developers to scaffold Vue applications, add ready-to-use Syncfusion<sup style="font-size:70%">&reg;</sup> Vue components, configure themes, set up Syncfusion<sup style="font-size:70%">&reg;</sup> MCP assistants, and install Syncfusion<sup style="font-size:70%">&reg;</sup> component skills, manage Syncfusion accounts, licenses, and check for CLI updates.
+The **Syncfusion<sup style="font-size:70%">&reg;</sup> CLI** is a command-line tool that helps developers create, configure, and manage Vue projects with Syncfusion<sup style="font-size:70%">&reg;</sup> Vue components. It simplifies project setup by enabling developers to scaffold Vue applications, add ready-to-use Syncfusion<sup style="font-size:70%">&reg;</sup> Vue components, configure themes, set up Syncfusion<sup style="font-size:70%">&reg;</sup> MCP assistants, install Syncfusion<sup style="font-size:70%">&reg;</sup> component skills, manage Syncfusion accounts, licenses, and check for CLI updates.
 
 For Vue development, the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI supports project creation with **Vite**. By using the Syncfusion<sup style="font-size:70%">&reg;</sup> CLI, developers can reduce manual configuration effort and quickly start building Vue projects with a recommended project structure, predefined templates, and the required component setup.
 

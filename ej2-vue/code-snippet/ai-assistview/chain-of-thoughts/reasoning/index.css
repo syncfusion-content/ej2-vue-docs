@@ -1,0 +1,16 @@
+.thinking-aiassistview {
+    height: 620px;
+    width: 70vw;
+    margin: 0 auto;
+}
+
+.thinking-aiassistview .banner-content .e-brain:before {
+    font-size: 35px;
+}
+
+
+@media only screen and (max-width: 750px) {
+    .thinking-aiassistview {
+        width: 100%;
+    }
+}

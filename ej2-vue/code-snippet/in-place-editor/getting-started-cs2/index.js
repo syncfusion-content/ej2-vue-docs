@@ -1,6 +1,6 @@
 
 import Vue from 'vue';
-import { InPlaceEditorPlugin,TimePicker, DateRangePicker , Rte, MultiSelect,  AutoComplete, ComboBox, ColorPicker, Slider  } from '@syncfusion/ej2-vue-inplace-editor';
+import { InPlaceEditorPlugin,DatePicker, DateTimePicker, TimePicker, DateRangePicker , Rte, MultiSelect,  AutoComplete, ComboBox, ColorPicker, Slider  } from '@syncfusion/ej2-vue-inplace-editor';
 
 Vue.use(InPlaceEditorPlugin);
 
@@ -165,7 +165,7 @@ new Vue({
         }
     },
      provide:{
-        "inplaceeditor":[TimePicker, DateRangePicker , Rte, MultiSelect,  AutoComplete, ComboBox, ColorPicker, Slider ]
+        "inplaceeditor":[DatePicker, DateTimePicker, TimePicker, DateRangePicker , Rte, MultiSelect,  AutoComplete, ComboBox, ColorPicker, Slider ]
   }
 
 });

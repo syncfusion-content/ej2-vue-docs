@@ -1,0 +1,13 @@
+.primitive-agent-trace {
+    max-width: 960px;
+    margin: 0 auto;
+}
+.primitive-agent-trace .demo-section {
+    margin-bottom: 32px;
+}
+
+@media only screen and (max-width: 750px) {
+    .primitive-agent-trace {
+        max-width: 100%;
+    }
+}

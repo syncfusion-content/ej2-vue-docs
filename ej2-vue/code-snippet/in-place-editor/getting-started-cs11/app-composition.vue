@@ -14,11 +14,14 @@
 </template>
 
 <script setup>
-  import { InPlaceEditorComponent } from '@syncfusion/ej2-vue-inplace-editor';
+  import { provide } from 'vue';
+  import { InPlaceEditorComponent, DatePicker } from '@syncfusion/ej2-vue-inplace-editor';
 
   const textModel = {
     placeholder: 'Enter your name'
   };
+
+  provide("inplaceeditor", [DatePicker]);
 </script>
 
 

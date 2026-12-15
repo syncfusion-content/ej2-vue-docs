@@ -1,0 +1,103 @@
+.primitive-prompt-input .demo-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 16px;
+    align-items: start;
+}
+.primitive-prompt-input .demo-chat {
+    display: grid;
+    grid-template-rows: minmax(260px, 1fr) auto;
+    gap: 12px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}
+.primitive-prompt-input .demo-thread {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 260px;
+    max-height: 360px;
+    overflow-y: auto;
+}
+.primitive-prompt-input .demo-empty {
+    margin: auto;
+    font-size: 13px;
+    color: #777;
+    text-align: center;
+}
+.primitive-prompt-input .demo-msg {
+    max-width: 85%;
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 20px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.primitive-prompt-input .demo-msg[data-role="user"] {
+    align-self: flex-end;
+    background: #e8e1f5;
+    color: #1c1b1f;
+}
+.primitive-prompt-input .demo-msg[data-role="assistant"] {
+    align-self: flex-start;
+    border: 1px solid #e0e0e0;
+}
+.primitive-prompt-input .demo-msg small {
+    display: block;
+    margin-top: 4px;
+    opacity: .7;
+    font-size: 12px;
+}
+.primitive-prompt-input .demo-side {
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+}
+.primitive-prompt-input .demo-panel {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}
+.primitive-prompt-input .demo-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 12px;
+    font-size: 13px;
+}
+.primitive-prompt-input .demo-controls label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+.primitive-prompt-input .demo-controls .wide {
+    grid-column: 1 / -1;
+}
+.primitive-prompt-input .demo-controls select,
+.primitive-prompt-input .demo-controls input[type="number"] {
+    min-width: 0;
+    flex: 1;
+}
+.primitive-prompt-input .demo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+.primitive-prompt-input .demo-footer {
+    font-size: 12px;
+    text-align: center;
+    opacity: .7;
+}
+.primitive-prompt-input .demo-header {
+    font-size: 12px;
+    opacity: .8;
+}
+@media only screen and (max-width: 750px) {
+    .primitive-prompt-input .demo-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

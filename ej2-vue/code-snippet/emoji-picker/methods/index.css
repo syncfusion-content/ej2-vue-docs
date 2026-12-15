@@ -1,0 +1,9 @@
+#container {
+  margin: 50px auto;
+}
+
+.method-buttons {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
