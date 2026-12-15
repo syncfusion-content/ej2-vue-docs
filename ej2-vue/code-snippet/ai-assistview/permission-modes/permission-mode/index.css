@@ -1,0 +1,11 @@
+.permission-mode-aiassistview {
+    height: 620px;
+    width: 70vw;
+    margin: 0 auto;
+}
+
+@media only screen and (max-width: 750px) {
+    .permission-mode-aiassistview {
+        width: 100%;
+    }
+}

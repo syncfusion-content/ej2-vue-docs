@@ -18,7 +18,7 @@ const aiassist = ref(null);
 const attachmentSettings = {
   saveUrl: 'https://services.syncfusion.com/js/production/api/FileUploader/Save',
   removeUrl: 'https://services.syncfusion.com/js/production/api/FileUploader/Remove',
-  allowedFileType: '.png'
+  allowedFileTypes: '.png'
 };
 
 // Prompt request handler

@@ -1,0 +1,13 @@
+.primitive-approval-card {
+    max-width: 720px;
+    margin: 0 auto;
+}
+.primitive-approval-card .demo-section {
+    margin-bottom: 32px;
+}
+
+@media only screen and (max-width: 750px) {
+    .primitive-approval-card {
+        max-width: 100%;
+    }
+}
