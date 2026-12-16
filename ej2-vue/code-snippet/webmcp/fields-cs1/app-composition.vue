@@ -1,0 +1,44 @@
+<template>
+    <div>
+        <EjsGrid v-webmcp="webMcpOptions"
+            :dataSource="orders"
+            :allowSorting="true"
+            :allowFiltering="true"
+            :allowPaging="true"
+            :columns="columns">
+        </EjsGrid>
+    </div>
+</template>
+<script setup>
+import { provide } from 'vue';
+import { GridComponent as EjsGrid, Sort, Filter, Page } from '@syncfusion/ej2-vue-grids';
+
+const orders = [
+    { OrderID: 10248, CustomerName: 'Paul Henriot', ShipCity: 'Reims', Freight: 32.38, Email: 'paul@example.com' },
+    { OrderID: 10249, CustomerName: 'Karin Josephs', ShipCity: 'London', Freight: 11.61, Email: 'karin@example.com' },
+    { OrderID: 10250, CustomerName: 'Mario Pontes', ShipCity: 'Rio de Janeiro', Freight: 65.83, Email: 'mario@example.com' },
+    { OrderID: 10251, CustomerName: 'Mary Saveley', ShipCity: 'London', Freight: 41.34, Email: 'mary@example.com' }
+];
+
+const columns = [
+    { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
+    { field: 'CustomerName', headerText: 'Customer', width: 150 },
+    { field: 'ShipCity', headerText: 'Ship City', width: 130 },
+    { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
+];
+provide('grid', [Sort, Filter, Page]);
+const webMcpOptions = {
+    name: 'orders',
+    context: () => ({ userId: 'u-101', roles: ['Reader'] }),
+    rolePermissions: {
+        Reader: ['grid.data.read', 'grid.view.update']
+    },
+    fields: {
+        OrderID: 'public',
+        CustomerName: 'public',
+        ShipCity: 'public',
+        Freight: 'internal',
+        Email: 'pii'
+    }
+};
+</script>
