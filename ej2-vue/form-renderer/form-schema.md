@@ -10,10 +10,10 @@ domainurl: ##DomainURL##
 
 # Form Schema in Vue Form Renderer component
 
-The Form Renderer is a schema-driven component. Everything the form renders — fields, layout, validation, conditional logic, and expression values — is declared in a single JSON object called the **form schema**, and that schema is passed to the component through the `schema` property.
+The Form Renderer is a schema-driven component. Everything the form renders — fields, layout, validation, conditional logic, and expression values — is declared in a single JSON object called the **form schema**, and that schema is passed to the component through the [schema](https://ej2.syncfusion.com/vue/documentation/api/form-renderer/schema) property.
 
 ```html
-<ejs-form-renderer id="form-renderer-control" :schema="formSchema"></ejs-form-renderer>
+<ejs-formrenderer id="form-renderer-control" :schema="formSchema"></ejs-formrenderer>
 ```
 
 ## Creating the Form Schema Visually
@@ -76,7 +76,7 @@ A flat dictionary where each key represents a property and its corresponding val
 
 ### Layout Definitions
 
-The `layout` property in the form schema defines the layout nodes within which the widgets are placed. The example below uses the same `firstName` and `country` fields defined above, both placed within a single panel:
+The [layout](https://ej2.syncfusion.com/vue/documentation/api/form-renderer/schema#layout) property in the form schema defines the layout nodes within which the widgets are placed. The example below uses the same `firstName` and `country` fields defined above, both placed within a single panel:
 
 ```json
 {
@@ -140,6 +140,7 @@ Every entry in `properties` must declare a `widget` from the following table. Th
 | `staticHtml` | `string` | Renders an arbitrary HTML snippet from `defaultValue`. Does not produce a submission value. |
 | `richTextEditor` | `string` | Rich text editor. |
 | `dataGrid` | `grid` | Editable grid. Column definitions live under the field's `columns` array. |
+| `matrix` | `matrix` | A table-like field that combines rows and columns of choices. The `matrixRows` array defines the questions and `matrixOptions` defines the answer columns. |
 
 ### Layout containers
 
@@ -151,6 +152,14 @@ Layout containers are **not** placed inside `properties`; they are placed inside
 | `table` | A grid of rows and columns. Each cell can contains own list of fields. |
 | `tabs` | A tab strip. Each tab holds its own list of fields. |
 | `card` | A boxed content area with title and subtitle. |
+| `dynamicPanel` | A repeatable group of fields. The `children` array defines the field template that is duplicated for each panel instance. |
+| `page` | A page node that contains fields and layout components for a wizard-style form. |
+
+## How to create a form in wizard mode
+
+A wizard form is a page-based form that guides users through multiple steps. Set `settings.formType` to `wizard` and place page nodes in the schema's `layout` array.
+
+For a complete example that includes page titles, navigation buttons, progress bar, thank-you page, and restart behavior, see [How to create a form in wizard mode](./how-to/create-wizard-form).
 
 ## Validations
 
