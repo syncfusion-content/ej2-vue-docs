@@ -5,6 +5,7 @@
       ref="aiassist"
       :prompt-request="onPromptRequest"
       :prompt-suggestions="promptSuggestions"
+      :library-loaders="libraryLoaders"
     />
   </div>
 </template>
@@ -20,6 +21,9 @@ export default {
   data() {
     return {
       promptSuggestions: ["Draw a CI/CD pipeline as a flowchart"],
+      libraryLoaders: {
+        mermaid: () => System.import("mermaid"),
+      },
     };
   },
 
