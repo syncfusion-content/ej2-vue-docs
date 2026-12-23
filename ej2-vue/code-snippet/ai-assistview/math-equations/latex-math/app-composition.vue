@@ -5,6 +5,7 @@
       ref="aiassist"
       :prompt-request="onPromptRequest"
       :prompt-suggestions="promptSuggestions"
+      :library-loaders="libraryLoaders"
     />
   </div>
 </template>
@@ -15,13 +16,16 @@ import { AIAssistViewComponent as EjsAiassistview } from "@syncfusion/ej2-vue-in
 
 const aiassist = ref(null);
 const promptSuggestions = ["Derive the quadratic formula"];
+const libraryLoaders = {
+  katex: () => System.import("katex"),
+};
 
 const onPromptRequest = (args) => {
   setTimeout(() => {
     if (!aiassist.value) return;
 
     const defaultResponse =
-      "The quadratic formula gives the roots of $ax^2 + bx + c = 0$:\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$";
+      "The quadratic formula gives the roots of $ax^2 + bx + c = 0$:\n\n$$\nx = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$";
     aiassist.value.ej2Instances.addPromptResponse(defaultResponse, true);
   }, 1000);
 };
