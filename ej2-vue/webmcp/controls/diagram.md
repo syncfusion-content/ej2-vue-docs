@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read the diagram, select nodes, zoom and pan, create nodes and connectors, or export and print the diagram.
 
-## Step 1: Register the Diagram
+## Register the Diagram
 
 Add the Diagram to the page. Then load its tools with `DiagramWebMcp` and connect it with the `v-webmcp` directive.
 

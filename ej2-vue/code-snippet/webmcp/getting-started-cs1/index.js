@@ -1,6 +1,6 @@
 import { createApp } from 'vue';
 import { WebMcp, GridWebMcp, vWebmcp } from '@syncfusion/ej2-vue-webmcp';
-import { GridComponent, Sort, Filter, Page } from '@syncfusion/ej2-vue-grids';
+import { GridComponent, Sort, Filter } from '@syncfusion/ej2-vue-grids';
 
 const orders = [
     { OrderID: 10248, CustomerName: 'Paul Henriot', ShipCity: 'Reims', Freight: 32.38, Email: 'paul@example.com' },
@@ -16,7 +16,6 @@ const App = {
             :dataSource="orders"
             :allowSorting="true"
             :allowFiltering="true"
-            :allowPaging="true"
             :columns="columns">
         </ejs-grid>
     </div>
@@ -41,7 +40,7 @@ const App = {
             }
         };
     },
-    provide: { grid: [Sort, Filter, Page] }
+    provide: { grid: [Sort, Filter] }
 };
 
 WebMcp.Inject(GridWebMcp);

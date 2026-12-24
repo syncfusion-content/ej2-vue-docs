@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read series, axes, indicators and strip lines, show or hide series, zoom, change titles, add or remove series, update data, or export the chart.
 
-## Step 1: Register the Chart
+## Register the Chart
 
 Add the Chart to the page. Then load its tools with `ChartWebMcp` and connect it with the `v-webmcp` directive.
 

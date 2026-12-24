@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read the content and selected HTML, select content, open dialogs, insert and format content, set block types and alignment, or print the content.
 
-## Step 1: Register the Rich Text Editor
+## Register the Rich Text Editor
 
 Add the Rich Text Editor to the page. Then load its tools with `RichTextEditorWebMcp` and connect it with the `v-webmcp` directive.
 

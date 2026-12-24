@@ -10,7 +10,7 @@ System.config({
         }
     },
     paths: {
-        "syncfusion:": "https://cdn.syncfusion.com/ej2/35.1.37/"
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
     },
     meta: {
         "https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js": { format: "global", exports: "Vue" }
@@ -44,6 +44,12 @@ System.config({
         "@syncfusion/ej2-svg-base": "syncfusion:ej2-svg-base/dist/ej2-svg-base.umd.min.js",
         "@syncfusion/ej2-vue-base": "syncfusion:ej2-vue-base/dist/ej2-vue-base.umd.min.js",
         "@syncfusion/ej2-vue-spreadsheet": "syncfusion:ej2-vue-spreadsheet/dist/ej2-vue-spreadsheet.umd.min.js",
+        "@syncfusion/ej2-office-chart": "syncfusion:ej2-office-chart/dist/ej2-office-chart.umd.min.js",
+        "@syncfusion/ej2-office-common": "syncfusion:ej2-office-common/dist/ej2-office-common.umd.min.js",
+        "@syncfusion/ej2-pdf": "syncfusion:ej2-pdf/dist/ej2-pdf.umd.min.js",
+        "@syncfusion/ej2-progressbar": "syncfusion:ej2-progressbar/dist/ej2-progressbar.umd.min.js",
+        "@syncfusion/ej2-xlsx": "syncfusion:ej2-xlsx/dist/ej2-xlsx.umd.min.js",
+        "@syncfusion/ej2-xlsx-renderer": "syncfusion:ej2-xlsx-renderer/dist/ej2-xlsx-renderer.umd.min.js",
         // WebMCP for Vue is loaded from a local build until its UMD file is published on the CDN.
         "@syncfusion/ej2-vue-webmcp": "ej2-vue-webmcp.umd.js"
     }

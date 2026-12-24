@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read cells, ranges and sheets, filter ranges, freeze panes, edit cells, find and replace, autofill, insert hyperlinks, or copy and save the workbook.
 
-## Step 1: Register the Spreadsheet
+## Register the Spreadsheet
 
 Add the Spreadsheet to the page. Then load its tools with `SpreadsheetWebMcp` and connect it with the `v-webmcp` directive.
 

@@ -10,7 +10,7 @@ System.config({
         }
     },
     paths: {
-        "syncfusion:": "https://cdn.syncfusion.com/ej2/35.1.37/"
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
     },
     meta: {
         "https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js": { format: "global", exports: "Vue" }
@@ -24,6 +24,12 @@ System.config({
         "@syncfusion/ej2-charts": "syncfusion:ej2-charts/dist/ej2-charts.umd.min.js",
         "@syncfusion/ej2-compression": "syncfusion:ej2-compression/dist/ej2-compression.umd.min.js",
         "@syncfusion/ej2-data": "syncfusion:ej2-data/dist/ej2-data.umd.min.js",
+        "@syncfusion/ej2-calculate": "syncfusion:ej2-calculate/dist/ej2-calculate.umd.min.js",
+        "@syncfusion/ej2-docx": "syncfusion:ej2-docx/dist/ej2-docx.umd.min.js",
+        "@syncfusion/ej2-docx-renderer": "syncfusion:ej2-docx-renderer/dist/ej2-docx-renderer.umd.min.js",
+        "@syncfusion/ej2-office-common": "syncfusion:ej2-office-common/dist/ej2-office-common.umd.min.js",
+        "@syncfusion/ej2-pdf": "syncfusion:ej2-pdf/dist/ej2-pdf.umd.min.js",
+        "@syncfusion/ej2-xlsx": "syncfusion:ej2-xlsx/dist/ej2-xlsx.umd.min.js",
         "@syncfusion/ej2-documenteditor": "syncfusion:ej2-documenteditor/dist/ej2-documenteditor.umd.min.js",
         "@syncfusion/ej2-dropdowns": "syncfusion:ej2-dropdowns/dist/ej2-dropdowns.umd.min.js",
         "@syncfusion/ej2-excel-export": "syncfusion:ej2-excel-export/dist/ej2-excel-export.umd.min.js",

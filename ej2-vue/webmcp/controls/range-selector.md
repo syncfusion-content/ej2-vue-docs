@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read settings and the selected data, set or reset the range, select a period, update the series, replace the data, or export and print the component.
 
-## Step 1: Register the Range Selector
+## Register the Range Selector
 
 Add the Range Selector to the page. Then load its tools with `RangeNavigatorWebMcp` and connect it with the `v-webmcp` directive.
 

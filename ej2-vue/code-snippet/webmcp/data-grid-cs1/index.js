@@ -1,6 +1,6 @@
 import { createApp } from 'vue';
 import { WebMcp, GridWebMcp, vWebmcp } from '@syncfusion/ej2-vue-webmcp';
-import { GridComponent, Sort, Filter, Page } from '@syncfusion/ej2-vue-grids';
+import { GridComponent, Sort, Filter, Edit, Toolbar } from '@syncfusion/ej2-vue-grids';
 
 const orders = [
     { OrderID: 10248, CustomerName: 'Paul Henriot', ShipCity: 'Reims', Freight: 32.38, Email: 'paul@example.com' },
@@ -16,7 +16,8 @@ const App = {
             :dataSource="orders"
             :allowSorting="true"
             :allowFiltering="true"
-            :allowPaging="true"
+            :editSettings="editSettings"
+            :toolbar="toolbar"
             :columns="columns">
         </ejs-grid>
     </div>
@@ -25,15 +26,17 @@ const App = {
     data() {
         return {
             orders,
+            editSettings: { allowEditing: true, allowAdding: true, allowDeleting: true },
+            toolbar: ['Add', 'Edit', 'Delete', 'Update', 'Cancel'],
             columns: [
                 { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
                 { field: 'CustomerName', headerText: 'Customer', width: 150 },
                 { field: 'ShipCity', headerText: 'Ship City', width: 130 },
-                { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
+                { field: 'Freight', headerText: 'Freight', format: 'C2', editType: 'numericedit', width: 100 }
             ],
             webMcpOptions: {
                 name: 'orders',
-                context: () => ({ userId: 'u-101', roles: ['Reader'] }),
+                context: () => ({ userId: 'u-101', roles: ['Editor'] }),
                 rolePermissions: {
                     Reader: ['grid.columns.read', 'grid.data.read', 'grid.rows.read', 'grid.selection.update', 'grid.view.update'],
                     Editor: ['grid.columns.read', 'grid.data.read', 'grid.rows.create', 'grid.rows.delete', 'grid.rows.export', 'grid.rows.read', 'grid.rows.update', 'grid.selection.update', 'grid.view.update']
@@ -42,7 +45,7 @@ const App = {
             }
         };
     },
-    provide: { grid: [Sort, Filter, Page] }
+    provide: { grid: [Sort, Filter, Edit, Toolbar] }
 };
 
 WebMcp.Inject(GridWebMcp);

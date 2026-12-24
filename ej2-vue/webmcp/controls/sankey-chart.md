@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read nodes and links, add or remove nodes, or add and update links.
 
-## Step 1: Register the Sankey Chart
+## Register the Sankey Chart
 
 Add the Sankey Chart to the page. Then load its tools with `SankeyWebMcp` and connect it with the `v-webmcp` directive.
 

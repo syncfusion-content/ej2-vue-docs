@@ -4,14 +4,15 @@
             :dataSource="orders"
             :allowSorting="true"
             :allowFiltering="true"
-            :allowPaging="true"
+            :editSettings="editSettings"
+            :toolbar="toolbar"
             :columns="columns">
         </EjsGrid>
     </div>
 </template>
 <script setup>
 import { provide } from 'vue';
-import { GridComponent as EjsGrid, Sort, Filter, Page } from '@syncfusion/ej2-vue-grids';
+import { GridComponent as EjsGrid, Sort, Filter, Edit, Toolbar } from '@syncfusion/ej2-vue-grids';
 
 const orders = [
     { OrderID: 10248, CustomerName: 'Paul Henriot', ShipCity: 'Reims', Freight: 32.38, Email: 'paul@example.com' },
@@ -24,12 +25,14 @@ const columns = [
     { field: 'OrderID', headerText: 'Order ID', isPrimaryKey: true, width: 100 },
     { field: 'CustomerName', headerText: 'Customer', width: 150 },
     { field: 'ShipCity', headerText: 'Ship City', width: 130 },
-    { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
+    { field: 'Freight', headerText: 'Freight', format: 'C2', editType: 'numericedit', width: 100 }
 ];
-provide('grid', [Sort, Filter, Page]);
+const editSettings = { allowEditing: true, allowAdding: true, allowDeleting: true };
+const toolbar = ['Add', 'Edit', 'Delete', 'Update', 'Cancel'];
+provide('grid', [Sort, Filter, Edit, Toolbar]);
 const webMcpOptions = {
     name: 'orders',
-    context: () => ({ userId: 'u-101', roles: ['Reader'] }),
+    context: () => ({ userId: 'u-101', roles: ['Editor'] }),
     rolePermissions: {
         Reader: ['grid.columns.read', 'grid.data.read', 'grid.rows.read', 'grid.selection.update', 'grid.view.update'],
         Editor: ['grid.columns.read', 'grid.data.read', 'grid.rows.create', 'grid.rows.delete', 'grid.rows.export', 'grid.rows.read', 'grid.rows.update', 'grid.selection.update', 'grid.view.update']

@@ -10,7 +10,7 @@ System.config({
         }
     },
     paths: {
-        "syncfusion:": "https://cdn.syncfusion.com/ej2/35.1.37/"
+        "syncfusion:": "https://cdn.syncfusion.com/ej2/36.1.28/"
     },
     meta: {
         "https://unpkg.com/vue@3.5.13/dist/vue.global.prod.js": { format: "global", exports: "Vue" }

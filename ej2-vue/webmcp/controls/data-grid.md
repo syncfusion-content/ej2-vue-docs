@@ -45,9 +45,11 @@ The options in this sample mean:
 | Option | What it does |
 |---|---|
 | `name` | The name the AI assistant sees. Tools appear as `orders_sortByColumn` and so on. |
-| `context` | Returns the signed-in user and their roles. Here the user has the `Reader` role. |
+| `context` | Returns the signed-in user and their roles. Here the user has the `Editor` role, so the AI assistant can add, edit and delete records. For a read-only user, return `roles: ['Reader']` instead. |
 | `rolePermissions` | Lists what each role may do. `Reader` can read and change the view; `Editor` can also change and export data. See [Permissions](#permissions). |
 | `onApprove` | Asks the user to approve before a change or export runs. The tool runs only when it returns `true`. See [Approvals](../approvals). |
+
+> This sample turns on sorting, filtering and editing (`editSettings` with the `Edit` and `Toolbar` modules), so the AI assistant can sort, filter, add, edit and delete records. To use other tools, turn on their features as shown in the next step.
 
 ## Step 2: Enable the Grid features
 

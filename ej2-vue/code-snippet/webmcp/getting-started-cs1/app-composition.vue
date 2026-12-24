@@ -4,14 +4,13 @@
             :dataSource="orders"
             :allowSorting="true"
             :allowFiltering="true"
-            :allowPaging="true"
             :columns="columns">
         </EjsGrid>
     </div>
 </template>
 <script setup>
 import { provide } from 'vue';
-import { GridComponent as EjsGrid, Sort, Filter, Page } from '@syncfusion/ej2-vue-grids';
+import { GridComponent as EjsGrid, Sort, Filter } from '@syncfusion/ej2-vue-grids';
 
 const orders = [
     { OrderID: 10248, CustomerName: 'Paul Henriot', ShipCity: 'Reims', Freight: 32.38, Email: 'paul@example.com' },
@@ -26,7 +25,7 @@ const columns = [
     { field: 'ShipCity', headerText: 'Ship City', width: 130 },
     { field: 'Freight', headerText: 'Freight', format: 'C2', width: 100 }
 ];
-provide('grid', [Sort, Filter, Page]);
+provide('grid', [Sort, Filter]);
 const webMcpOptions = {
     name: 'orders',
     context: () => ({ userId: 'u-101', roles: ['Reader'] }),

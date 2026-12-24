@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read page details, page text, form fields and annotations, go to pages and bookmarks, search and zoom, add, update or delete annotations and redactions, or download, print and copy text.
 
-## Step 1: Register the PDF Viewer
+## Register the PDF Viewer
 
 Add the PDF Viewer to the page. Then load its tools with `PdfViewerWebMcp` and connect it with the `v-webmcp` directive.
 

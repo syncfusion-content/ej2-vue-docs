@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to summarize the data, change how the chart looks, replace a series' data, or export the chart.
 
-## Step 1: Register the Accumulation Chart
+## Register the Accumulation Chart
 
 Add the Accumulation Chart to the page. Then load its tools with `AccumulationChartWebMcp` and connect it with the `v-webmcp` directive.
 

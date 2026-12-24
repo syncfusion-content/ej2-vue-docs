@@ -14,7 +14,7 @@ WebMCP enables an AI assistant in the browser to work with the Syncfusion® Vue 
 
 Once connected, a user can ask the AI assistant to read map settings and layer data, zoom and pan, replace layer data, add or remove layers and markers, or export and print the map.
 
-## Step 1: Register the Maps
+## Register the Maps
 
 Add the Maps to the page. Then load its tools with `MapsWebMcp` and connect it with the `v-webmcp` directive.
 
