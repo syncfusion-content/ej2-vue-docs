@@ -5,6 +5,7 @@
       ref="aiassist"
       :prompt-request="onPromptRequest"
       :prompt-suggestions="promptSuggestions"
+      :library-loaders="libraryLoaders"
     />
   </div>
 </template>
@@ -15,6 +16,9 @@ import { AIAssistViewComponent as EjsAiassistview } from "@syncfusion/ej2-vue-in
 
 const aiassist = ref(null);
 const promptSuggestions = ["Draw a CI/CD pipeline as a flowchart"];
+const libraryLoaders = {
+  mermaid: () => System.import("mermaid"),
+};
 
 const onPromptRequest = (args) => {
   setTimeout(() => {
